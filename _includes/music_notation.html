@@ -159,27 +159,45 @@
     [V: 2]z | "^Ⅰ"[F,A,C]4 | "^V7"[E,B,C]4 | "^Ⅰ"[F,A,C]2 F, A, | "^Ⅳ"[F,B,D]2 z
     w: _ _ _ _ | _ _ _ _ | _ _ _ _ | _ _ _ _ | _
     ' %}
-    {% elsif staff == "poprhythm" %}
+    {% elsif staff == "popRhythmPractice" %}
     {% assign notes = '
     X: 1
     T:
     M: 4/4
     L: 1/8
-    Q: 1/4=45
+    Q: 1/4=85
     K: C
-    z2 z2 z2 z2 | c2 c2 c2 c2 | cc cc cc cc | c/2c/2c/2c/2 c/2c/2c/2c/2 c/2c/2c/2c/2 c/2c/2c/2c/2 |
-    ' %}
-    {% elsif staff == "poprhythm2" %}
-    {% assign notes = '
-    X: 1
-    T:
-    M: 4/4
-    L: 1/8
-    Q: 1/4=67
-    K: C
-    c2 cc c/2c/2c/2c/2 z2 |
-    c3 c c3 c | c c3 c c3 | c3/2c/2 c3/2c/2 c3/2c/2 c3/2c/2 | c/2c3/2 c/2c3/2 c/2c3/2 c/2c3/2 |
+    cc cc cc cc | c/2c/2c/2c/2 c/2c/2c/2c/2 c/2c/2c/2c/2 c/2c/2c/2c/2 | c2 c2 c2 c2 |
     cc/2c/2 cc/2c/2 cc/2c/2 cc/2c/2 | c/2c/2c c/2c/2c c/2c/2c c/2c/2c | c/2cc/2 c/2cc/2 c/2cc/2 c/2cc/2 |
+    w: 大得得 | 得得大 | 得大得
+    c3/2c/2 c3/2c/2 c3/2c/2 c3/2c/2 | c/2c3/2 c/2c3/2 c/2c3/2 c/2c3/2 | c3 c c3 c | c c3 c c3 :|
+    w: 大得(1拍) | 得大(1拍) | 大(1.5拍)得 | 得(0.5拍)大
+    ' %}
+    {% elsif staff == "popRhythmPractice2" %}
+    {% assign notes = '
+    X: 1
+    T:
+    M: 4/4
+    L: 1/8
+    Q: 1/4=85
+    K: C
+    C,2 C,2 C,2 C,2 | f4 f4 | ff f2 f2 z2 |
+    C,2 C,2 C,2 C,2 | f2 ff f2 z2 | z2 ff ff f2 |
+    C,2 C,2 C,2 C,2 | f4 z2 ff | ff z2 z2 f2 |
+    C,2 C,2 C,2 C,2 | z2 ff f2 z2 | f2 ff ff z2 |
+    C,2 C,2 C,2 C,2 | z2 f4 ff | f4 z2 f2 |
+    C,2 C,2 C,2 C,2 | ff ff ff zf | ff zf f2 z2 |
+    C,2 C,2 C,2 C,2 | "^16分练习"f2 ff/2f/2 f4 | ff/2f/2 ff/2f/2 ff f2 |
+    C,2 C,2 C,2 C,2 | z2 ff/2f/2 ff f/2f/2f | z f/2f/2 ff z f/2f/2 f2 |
+    C,2 C,2 C,2 C,2 | "^附点练习"f3f f2 f2 | ff f3f f2 |
+    C,2 C,2 C,2 C,2 | ff ff f3f | ff3 f2 z2 |
+    C,2 C,2 C,2 C,2 | z2 f2 ff3 | zf f2 zf f2 |
+    C,2 C,2 C,2 C,2 | ff z2 zf f2 | "^注意发音"f3f ff3 |
+    C,2 C,2 C,2 C,2 | "^大切分 - 不要停 - 第二个得向上的时候甩出去"f f2 f f2 f2 | f2 f f2 f f2|
+    C,,2 C,,2 C,,2 C,,2 | "综合练习"zf f2 zf f2 | zf f/2f/2f z2 f2 |
+    C,,2 C,,2 C,,2 C,,2 | f3f f2 f2 | f/2f/2f/2f/2 f2 z f/2f/2 f2 |
+    C,,2 C,,2 C,,2 C,,2 | z4 z f/2f/2 ff | zf zf f/2f/2f/2f/2 f/2f/2f |
+    C,,2 C,,2 C,,2 C,,2 | f/2f/2 z z f/2f/2 f/2f/2 z z2 | zf f/2f/2f zf f2 |
     ' %}
     {% endif %}
     {% endif %}
