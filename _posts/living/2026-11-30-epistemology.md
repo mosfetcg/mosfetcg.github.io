@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: blue_variant
 title:  "知识论"
 author: mosfet
 category: living
@@ -55,7 +55,7 @@ p=1,b=1, C->100% => K->100%
 # 常见逻辑对应(假设C完全准确)
   p  b   K
   1  0   错过/误判
-  0  1   误会 (没能理解正确事实)
+  0  1   错误 (没能理解正确事实)
   0  0   正确拒斥 压根没信
 ```
 p,b为假时，无论什么情况都不能称为知识。  
