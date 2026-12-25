@@ -8,7 +8,6 @@ tags: academic hidden 微积分
 
 注意本文属于数学核心标准(**academic**字样)的沿续。  
 
----
 ```
 Differential Calculus     不在本文范围
 Integral Calculus         REST to main✅

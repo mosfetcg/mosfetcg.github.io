@@ -17,7 +17,7 @@ Differential Calculus     u4~u6 26.9.24✅
 Integral Calculus         不在本文范围
 Multivariable calculus    不在本文范围
 ```
-`▼`本章内容稍非核心，但它们依旧是确定的，所以可以放在这里。  
+`▼`本章内容稍非核心，称为外部资料。但它们依旧是确定的，所以可以放在这里。  
 
 ## 表达式快速参考
 ```ruby
