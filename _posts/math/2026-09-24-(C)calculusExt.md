@@ -1,6 +1,6 @@
 ---
 layout: page
-title:  "03calculusExt"
+title:  "(C)calculusExt"
 author: mosfet
 category: math
 tags: academic hidden 微积分
